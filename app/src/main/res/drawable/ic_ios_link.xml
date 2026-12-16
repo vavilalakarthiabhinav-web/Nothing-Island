@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS "Personal Hotspot" chain-link glyph. Tint it with a color filter. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M10.6,13.4a4.4,4.4 0 0 1 0,-6.2l2.4,-2.4a4.4,4.4 0 0 1 6.2,6.2l-1.1,1.1"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+    <path
+        android:pathData="M13.4,10.6a4.4,4.4 0 0 1 0,6.2l-2.4,2.4a4.4,4.4 0 0 1 -6.2,-6.2l1.1,-1.1"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

@@ -1,0 +1,25 @@
+# Android / Gradle local and build files
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+
+# IDE files
+.idea/
+.DS_Store
+
+# Machine-specific SDK path
+local.properties
+
+# Build outputs and signing files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
