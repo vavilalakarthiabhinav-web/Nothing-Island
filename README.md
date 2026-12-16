@@ -57,27 +57,9 @@ The app does not use any analytics, ads or third-party SDKs, and it does not hav
 4. If Android shows **Restricted setting** and blocks the Accessibility or Notification access switch, open Settings > Apps > Nothing-Island, tap the three-dot menu, and choose **Allow restricted settings**. Then return and turn the service on.
 5. On some phones (Xiaomi/HyperOS, Oppo/ColorOS, Vivo, Samsung), also turn off battery optimisation for Nothing-Island and allow auto-start so the service stays on.
 
-## Build
-
-1. Clone the repository.
-2. Open the project in Android Studio (Ladybug or newer), or create `local.properties` with your SDK path:
-   ```
-   sdk.dir=/path/to/Android/Sdk
-   ```
-   `local.properties` is ignored by Git and must not be committed.
-3. Build a debug APK:
-   ```
-   ./gradlew assembleDebug
-   ```
-   On Windows use `gradlew.bat assembleDebug`.
-4. The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
-5. To install it on a connected phone:
-   ```
-   adb install -r app/build/outputs/apk/debug/app-debug.apk
-   ```
 
 The project uses only the AndroidX dynamic animation library (`androidx.dynamicanimation:dynamicanimation:1.0.0`). No API keys or signing keys are needed for debug builds.
 
 ## Disclaimer
 
-This project is unofficial and is not affiliated with, endorsed by, or sponsored by Nothing Technology Limited or Apple Inc.
+This project is unofficial and is not affiliated with, endorsed by, or sponsored by Nothing Technology Limited or Apple Inc. This project is made by a teenager whos really curious. @Karthii_67_ is my instagram handle, dm if u find any bugs or glitches.Thank You for installing,Star this repo it really helps me.
